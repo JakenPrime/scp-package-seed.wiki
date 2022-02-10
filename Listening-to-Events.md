@@ -2,35 +2,32 @@
 
 In order to add a listener to an event you’ll need to set up a new EventServiceProvider class.
 
-Inherit the EventServiceProvider on your new EventServiceProvider class.
+The naming convention for the new class should be the package name followed by "EventServiceProvider".
 
-`class NewEventServiceProvider extends EventServiceProvider`
+Inherit the EventServiceProvider class.
 
-Add a protected $listen empty array variable
+Add your new EventServiceProvider to your packages ServiceProvider $providers, refer to [Service Providers](https://github.com/synergycp/scp-package-seed/wiki/Service-Providers) for setting up a ServiceProvider.
 
-`protected $listen = [];`
+```
+class NewServiceProvider
+extends ServiceProvider
+{
+    /**
+     * @var array
+     */
+    protected $providers = [
+        NewEventServiceProvider::class,
+        NewRoutesProvider::class,
+    ];
+```
 
 ## **Setting Up a Listener to an Event**
 
-Put the event class in the $listen variable, set to an empty array.
+Add the event class you to your EventServiceProvider.
 
-```
-protected $listen = [
-    CreatedEvent::class => [
-      
-    ],
-];
-```
+Add the listener classes you want listening to the event.
 
-Inside the event empty array put the listener classes you want listening to the event.
-
-```
-CreatedEvent::class => [
-      EventLogger::class,
-      SyncToServer::class,
-    ],
-```
-
+Listener classes must have a public handle method with the event as the parameter.
 
 Example:
 
