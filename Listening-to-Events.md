@@ -8,6 +8,8 @@ Inherit the EventServiceProvider class.
 
 Add your new EventServiceProvider to your packages ServiceProvider $providers, refer to [Service Providers](https://github.com/synergycp/scp-package-seed/wiki/Service-Providers) for setting up a ServiceProvider.
 
+Only one EventServiceProvider should be need for a package.
+
 ```
 class NewServiceProvider
 extends ServiceProvider
