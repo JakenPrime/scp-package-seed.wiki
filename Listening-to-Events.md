@@ -47,4 +47,12 @@ class NewEventServiceProvider extends EventServiceProvider
 }
 ```
 
+```
+class DeleteFromServer {
+  public function handle (DeletedEvent $event) {
+
+  }
+}
+```
+
 
