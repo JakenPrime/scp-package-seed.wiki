@@ -27,6 +27,7 @@ extends ServiceProvider
         RdnsEventServiceProvider::class,
         NewRoutesProvider::class,
     ];
+}
 ```
 
 ## **Setting Up a Listener to an Event**
