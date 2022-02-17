@@ -13,6 +13,8 @@ Add your new EventServiceProvider to your packages ServiceProvider $providers, r
 Only one EventServiceProvider should be need for a package.
 
 ```
+<?php
+
 namespace Packages\Rdns\App;
 
 class RdnsServiceProvider
@@ -38,6 +40,8 @@ Listener classes must have a public handle method with the event as the paramete
 Example:
 
 ```
+<?php
+
 namespace Packages\Rdns\App;
 
 class RdnsEventServiceProvider extends EventServiceProvider
@@ -59,6 +63,8 @@ class RdnsEventServiceProvider extends EventServiceProvider
 ```
 
 ```
+<?php
+
 namespace Packages\Rdns\App;
 
 class DeleteFromServer {
