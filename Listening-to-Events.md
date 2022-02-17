@@ -59,6 +59,8 @@ class RdnsEventServiceProvider extends EventServiceProvider
 ```
 
 ```
+namespace Packages\Rdns\App;
+
 class DeleteFromServer {
   //the argument for the handler needs to be the event the listener is tied to in the EventServiceProvider
   public function handle (DeletedEvent $event) {
